@@ -1,8 +1,28 @@
 # Comandos do Git 
 
-### Configurações iniciais - primeira vez de uso -
+## Configurações iniciais - primeira vez de uso -
 
-- Primeiro deverá configura-lo, estabelecendo seu nome de usuário e endereço de email, já que esta informação será usada de maneira inalterável nos “commits” que enviar.
+### Instalar o Git no Windows
+
+- Baixe o instalador mais recente do [Git para windows](https://gitforwindows.org/) 
+
+-> Quando tiver iniciado o instalador com sucesso, você vai ver a tela do assistente de configuração do Git. Siga os avisos Next e Finish para concluir a instalação. As opções padrão funcionam para a maioria dos usuários.
+
+-> Abra um prompt de comando (ou Git Bash se durante a instalação você optou por não usar o Git do Prompt de Comando do Windows).
+
+### Instalar o Git no Linux
+
+-> Pelo shell, instale o Git usando apt-get:
+
+`$ sudo apt-get install git`
+
+`$ sudo apt-get update`
+
+-> Verifique se a instalação foi bem-sucedida digitando a git --version:
+
+`$ git --version`
+
+- Agora você deverá configura-lo, estabelecendo seu nome de usuário e endereço de email, já que esta informação será usada de maneira inalterável nos “commits” que enviar.
 
 `$ git config --global user.name "Nome do usuário"`
 
