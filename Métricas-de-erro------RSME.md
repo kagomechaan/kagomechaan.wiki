@@ -22,11 +22,11 @@ Eu não recomendo que você use RMSE para avaliar modelos de classificação, j�
 
 ### Entendendo a fórmula:
 
-- `n` é o número de amostras
+- `n` é o número de amostras;
 
-- `y_i` é o valor observado para a amostra i
+- `y_i` é o valor observado para a amostra i;
 
-- `p_i` é o valor previsto pelo modelo para a amostra i
+- `p_i` é o valor previsto pelo modelo para a amostra i.
 
 ### Passos:
 
