@@ -10,17 +10,17 @@ Em geral, o RMSE é mais comumente utilizado na avaliação do modelo em dados f
 Considere um conjunto de dados com 10 observações, onde 9 dessas observações têm um erro bruto de 1 e uma observação tem um erro bruto de 100.
 Se você estiver usando o RMSE como métrica de avaliação, o erro bruto de 100 será elevado ao quadrado e terá uma influência muito maior no resultado final do que os erros de 1.
 
-- Como o RMSE é Afetado Por Outliers?
+### Como o RMSE é Afetado Por Outliers?
 
 Outliers são valores extremos que estão fora da faixa normal de um conjunto de dados. Eles podem ter um impacto significativo no modelo, pois podem distorcer a média e, consequentemente, afetar o valor do RMSE. Por exemplo, imagine novamente que temos um conjunto de dados de preço de casas em uma cidade. Se tivermos 4 casas com valor de R$ 100.000 e uma casa com valor de R$ 2.000.000, esta última pode ter uma influência muito maior no RMSE. Nem sempre é correto excluir os outliers, então recomendo que você avalie seu modelo com mais métricas além do RMSE para ter uma perspectiva melhor de como ele está atuando em várias áreas dos seus dados (por exemplo, valores extremos vs valores médios).
 
-- O RMSE Pode Ser Usado Para Avaliar Modelos De Classificação?
+### O RMSE Pode Ser Usado Para Avaliar Modelos De Classificação?
 
 Eu não recomendo que você use RMSE para avaliar modelos de classificação, já que ele foi criado pensando em rótulos puramente numéricos em vez de categorias ou classes.
  
 ![image](https://github.com/kagomechaan/kagomechaan/assets/111253954/d70decf8-9ff6-4140-ad1e-cb604513860d)
 
-Onde:
+### Entendendo a fórmula:
 
 - `n` é o número de amostras
 
@@ -28,7 +28,7 @@ Onde:
 
 - `p_i` é o valor previsto pelo modelo para a amostra i
 
-Passos:
+### Passos:
 
   1. Você faz a diferença entre o valor previsto e o realizado de uma amostra;
   2. Eleva ao quadrado;
