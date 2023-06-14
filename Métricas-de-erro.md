@@ -1,4 +1,6 @@
-### ➡️ RSME - (raiz do erro quadrático médio) 
+### ➡️ RSME 
+
+`Raiz do erro quadrático médio`
 
   > Medida de erro absoluto. 
 
@@ -20,7 +22,7 @@ Eu não recomendo que você use RMSE para avaliar modelos de classificação, j�
  
 ![image](https://github.com/kagomechaan/kagomechaan/assets/111253954/d70decf8-9ff6-4140-ad1e-cb604513860d)
 
-### Entendendo a fórmula:
+- Entendendo a fórmula:
 
 - `n` é o número de amostras;
 
