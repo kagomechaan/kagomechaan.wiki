@@ -2,11 +2,11 @@
 
 `Raiz do erro quadrático médio`
 
+`É uma métrica de avaliação para medir o desempenho de modelos de regressão.`
+
   > Medida de erro absoluto. 
 
   > Não depende da escala.
-
-`É uma métrica de avaliação para medir o desempenho de modelos de regressão.`
 
 Em geral, o RMSE é mais comumente utilizado na avaliação do modelo em dados fora da amostra, pois ele fornece uma medida mais intuitiva, já que os resultados são expressos nas unidades de medida originais dos dados observados. Ele é mais sensível às observações com erros muito grandes, 'outliers'.
 Considere um conjunto de dados com 10 observações, onde 9 dessas observações têm um erro bruto de 1 e uma observação tem um erro bruto de 100.
@@ -24,17 +24,50 @@ Eu não recomendo que você use RMSE para avaliar modelos de classificação, j�
 
 - Entendendo a fórmula:
 
-- `n` é o número de amostras;
+-> `n` é o número de amostras;
 
-- `y_i` é o valor observado para a amostra i;
+-> `y_i` é o valor observado para a amostra i;
 
-- `p_i` é o valor previsto pelo modelo para a amostra i.
+-> `p_i` é o valor previsto pelo modelo para a amostra i.
 
 - Passos:
 
-  1. Você faz a diferença entre o valor previsto e o realizado de uma amostra;
-  2. Eleva ao quadrado;
-  3. Divide pela quantidade total da amostra;
-  4. Então faz a raiz quadrada no final. 
+ 1º Você faz a diferença entre o valor previsto e o realizado de uma amostra;
+
+ 2º Eleva ao quadrado;
+
+ 3º Divide pela quantidade total da amostra;
+
+ 4º Então faz a raiz quadrada no final. 
 
  `Quanto menor o resultado, melhor.`
+
+### ➡️ MAE
+
+`Erro Médio Absoluto`
+
+Ela mede a média da diferença absoluta entre os valores previstos pelo modelo e os valores observados. Imagine que você tenha um modelo de machine learning que foi treinado para prever o consumo de combustível de uma frota de veículos. Se o modelo prevê que um determinado veículo vai consumir 10 litros de combustível para percorrer 100 quilômetros, mas o consumo real foi de 12 litros, o erro absoluto da previsão seria de 2 litros. Após calcular o erro absoluto para cada previsão, você pode calcular o MAE, que é a média dos erros absolutos. Note que ele não diferencia entre erros positivos e negativos. Se o MAE for de 2 litros, significa que o modelo tende a subestimar ou superestimar o consumo de combustível em 2 litros.
+
+Essa é uma forma intuitiva de interpretar este erro, mas não confunda isso com estabelecer um intervalo de confiança para as previsões. 
+
+Ele é melhor usado em casos em que os erros próximos da mediana são mais importantes do que os erros extremos (outliers).
+
+![image](https://github.com/kagomechaan/kagomechaan/assets/111253954/b8818ed6-8b12-4d61-89ce-0a21e23613b1)
+
+- Entendendo a fórmula:
+
+-> n é o número de amostras;
+
+-> y é o valor observado para cada amostra;
+
+-> p é o valor previsto pelo modelo para cada amostra;
+
+-> | | representa o valor absoluto.
+
+`Quanto menor o resultado, melhor `
+
+- Diferença Entre Erro Absoluto e Relativo
+
+`O erro absoluto é a diferença entre o valor previsto pelo modelo de machine learning e o valor observado.`
+
+`O erro relativo, por outro lado, é o erro absoluto em relação ao valor observado.`
