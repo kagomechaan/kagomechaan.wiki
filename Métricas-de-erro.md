@@ -1,3 +1,5 @@
+[Referência](https://mariofilho.com/rmse-raiz-do-erro-quadratico-medio-em-machine-learning/#diferen%C3%A7a-entre-rmse-e-mse)
+
 # ➡️ RSME 
 
 `Raiz do erro quadrático médio`
