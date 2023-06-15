@@ -13,13 +13,13 @@ A mediana te mostra a o valor que esta no meio exato da amostra. Podendo ser uma
 ***
 # ➡️ Valor mínimo
 
-É o menor valor da amostra
+É o menor valor da amostra.
 
 ***
 
 # ➡️ Valor máximo
 
-É o maior valor da amostra
+É o maior valor da amostra.
 
 ***
 # ➡️ Variância
