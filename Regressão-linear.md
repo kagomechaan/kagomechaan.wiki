@@ -52,22 +52,12 @@ Exemplo: Para prever o custo de um plano de saúde, verificando além da idade o
 
 É a relação entre os dados, sendo entre 1 e -1. Quanto mais próxima de 0 a relação vai ficando mais fraca. Quanto mais próxima de 1 e -1, ela vai ficando mais forte. As relações positivas significam que quanto mais o dado A aumenta o dado B vai aumentar também, de acordo com o dado A. Agora quando a correlação entre esses dois dados for diferente, quanto mais o dado A aumenta, mais o dado B diminui, ou o contrário, significa que a correlação será negativa. O fato de a correlação ser forte ou fraca não tem a ver com o sinal, mas unicamente com a proximidade que tem com o 0.
 
-  - <span style="color: red"> getCardsByTitles: </span>
+![image](https://github.com/kagomechaan/kagomechaan/assets/111253954/42ba8094-3124-456e-a2f1-2dad5625901b)
 
-    •	1 -> Perfeita
+No gráfico, quando os dados estão mais juntinhos, já dá para analisar que a correlação entre eles é mais forte. Quando os dados estão mais espalhados, a gente pode analisar que a correlação entre eles é mais fraca, que não existe uma relação matemática forte entre as variáveis que estão expostas no gráfico. 
 
-    •	0,7 -> Forte
+Exemplo:
 
-    •	0,5 -> Moderada
+> Positivo: Conforme a idade do cliente aumenta, o custo do plano de saúde aumenta também. Pela inclinação, que vai para cima, a gente já sabe que a correlação vai ser positiva. As duas variáveis crescem de forma linear.
 
-    •	0,25 -> Fraca
-
-    •	0 -> Inexistente
-
-    •	-0,25 -> Fraca
-
-    •	-0,5 -> Moderada
-
-    •	-0,7 -> Forte
-
-    •	-1 -> Perfeita
+> Negativo: Quanto mais baixa a temperatura, mais uma loja vende casacos. Quanto mais a variável x -> temperatura diminui, mais a variável y -> casaco aumenta. A inclinação desse gráfico vai para baixo.
