@@ -12,7 +12,7 @@ Regressão linear é uma equação para se estimar a condicional de uma variáve
 
      4º Previsão.
 
-* Condições para regressão linear
+## Condições para regressão linear
 
 -> `Correlação:` É necessário que as variáveis dependentes e independentes sejam de moderadas a forte. Uma relação fraca, indica que não existe uma relação entre as duas variáveis, então você não vai ter um bom modelo para fazer previsões.
 
