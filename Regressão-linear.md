@@ -1,4 +1,4 @@
-* O que é?
+❇️ O que é?
 
 Regressão linear é uma equação para se estimar a condicional de uma variável y, dados os valores de algumas outras variáveis x. A regressão, em geral, tem como objetivo tratar de um valor que não se consegue estimar inicialmente. A regressão linear é baseada na hipótese de que existe uma relação linear entre as variáveis dependentes e independentes. Isso significa que o aumento ou a diminuição de uma variável independente leva a um aumento ou a uma diminuição proporcional na variável dependente.
 
@@ -12,7 +12,7 @@ Regressão linear é uma equação para se estimar a condicional de uma variáve
 
      4º Previsão.
 
-## Condições para regressão linear
+❇️ Condições para regressão linear
 
 -> `Correlação:` É necessário que as variáveis dependentes e independentes sejam de moderadas a forte. Uma relação fraca, indica que não existe uma relação entre as duas variáveis, então você não vai ter um bom modelo para fazer previsões.
 
@@ -20,13 +20,13 @@ Regressão linear é uma equação para se estimar a condicional de uma variáve
 
 -> `Residuais padronizados:` Espera-se que eles sejam próximos a uma distribuição normal e que eles não sejam correlacionados. Para avaliar a gente pode analisar o histograma, diagrama de normalidade ou teste de Shapiro-wilk, dentre outros métodos, esses são os básicos.
 
-* Regressão linear simples: (Y -> x)
+❇️ Regressão linear simples: (Y -> x)
 
 `Uma única variável explanatória para prever uma variável dependente.`
 
 Exemplo: Prever o custo de um plano de saúde, verificando a idade, uma variável dependente explicada por uma variável explanatória. Y = custo (variável dependente), x = idade (variável explanatória). 
 
-* Regressão linear múltipla: (Y -> x1, x2, x3)
+❇️ Regressão linear múltipla: (Y -> x1, x2, x3)
 
 `Duas ou mais variáveis explanatórias, para prever uma dependente.`
 
@@ -48,7 +48,7 @@ Exemplo: Para prever o custo de um plano de saúde, verificando além da idade o
 
 # ➡️ Correlação
 
-* O que é?
+❇️ O que é?
 
 É a relação entre os dados, sendo entre 1 e -1. Quanto mais próxima de 0 a relação vai ficando mais fraca. Quanto mais próxima de 1 e -1, ela vai ficando mais forte. As relações positivas significam que quanto mais o dado A aumenta o dado B vai aumentar também, de acordo com o dado A. Agora quando a correlação entre esses dois dados for diferente, quanto mais o dado A aumenta, mais o dado B diminui, ou o contrário, significa que a correlação será negativa. O fato de a correlação ser forte ou fraca não tem a ver com o sinal, mas unicamente com a proximidade que tem com o 0.
 
