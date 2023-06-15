@@ -155,5 +155,3 @@ Uma linha de tendência média móvel suaviza flutuações nos dados para mostra
 No exemplo a seguir, uma linha de tendência média móvel mostra um padrão no número de casas vendidas em um período de 26 semanas.
 
 ![image](https://github.com/kagomechaan/kagomechaan/assets/111253954/64a022f4-ca7a-4819-b71a-98e2dd694cf8)
-
-
