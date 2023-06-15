@@ -46,7 +46,7 @@ Exemplo: Para prever o custo de um plano de saúde, verificando além da idade o
 
 ***
 
-# Correlação
+# ➡️ Correlação
 
 * O que é?
 
@@ -61,3 +61,43 @@ Exemplo:
 > Positivo: Conforme a idade do cliente aumenta, o custo do plano de saúde aumenta também. Pela inclinação, que vai para cima, a gente já sabe que a correlação vai ser positiva. As duas variáveis crescem de forma linear.
 
 > Negativo: Quanto mais baixa a temperatura, mais uma loja vende casacos. Quanto mais a variável x -> temperatura diminui, mais a variável y -> casaco aumenta. A inclinação desse gráfico vai para baixo.
+
+`Covariância:` Mede o grau de dependência, ou relação matemática entre duas variáveis numéricas.
+
+:red_circle: Correlação não é causa, nem sempre a correlação entre variáveis indica que uma causa ou influencia a outra. A causa pode ser elemento do acaso ou é um elemento oculto, que não é mostrado nos dados estudados.
+
+Exemplo: Pessoas mais simpáticas ganham mais votos, ou as pessoas que ganham mais votos se tornam mais simpáticas?
+
+***
+
+# ➡️ Coeficiente de determinação  R²
+
+Mostra o quanto o modelo consegue explicar os valores, quanto maior, mais explicativo ele é. Varia de 0 até 1, sempre positivo.
+
+* Só calcular a correlação e elevar ao quadrado.
+
+Exemplo: O custo do plano de saúde de acordo com a idade do paciente. 
+
+-> Correlação: 0,93
+
+-> R²: 0,86
+
+Significa que 86% do custo do plano de saúde pode ser explicado de acordo com a idade dos pacientes. Quer dizer que a variável dependente consegue ser explicada pelas variáveis explanatórias presentes no modelo.
+ 
+
+***
+
+# ➡️ Previsão
+
+`Linha de tendencia / melhor ajuste:`É uma linha de representação gráfica para indicar o sentido e a direção de dados no gráfico que auxilia a entender seu movimento. Quando o valor de R² = 1, significa que a linha se encaixa perfeitamente nos dados. O valor de R² determina a confiabilidade da linha de tendencia, dizendo se a linha está próxima ou de acordo com os dados do gráfico.
+
+* Como prever: 
+
+> Intersecção + (inclinação * valor a prever)
+
+## Tipos de linhas de tendencia
+
+### Linear
+
+Uma linha de tendência linear é uma linha reta de melhor ajuste que é usada com conjuntos de dados lineares simples. Seus dados serão lineares se o padrão em seus pontos de dados se parecer com uma linha. Uma linha de tendência linear geralmente mostra que algo está aumentando ou diminuindo a uma taxa constante.
+No exemplo a seguir, uma linha de tendência linear mostra claramente que as vendas de frigorífico aumentaram consistentemente em um período de 13 anos. Observe que o valor R-quadrado é 0,9036, que é um bom ajuste da linha para os dados.
