@@ -1,1 +1,1 @@
-# [Emojis](https://github.com/ikatyang/emoji-cheat-sheet/blob/master/README.md)
+# [Emojis do README.MD](https://github.com/ikatyang/emoji-cheat-sheet/blob/master/README.md)
