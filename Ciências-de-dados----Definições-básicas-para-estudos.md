@@ -10,7 +10,9 @@ Exemplo: Se quisermos ver a média de salário em um setor da empresa. 10 funcio
 
 A mediana te mostra a o valor que esta no meio exato da amostra. Sendo uma boa alternativa para a média, caso tenha outliers.
 
-# Desvio padrão
+***
+
+# ➡️ Desvio padrão
 
 O desvio padrão é uma medida estatística que indica a dispersão ou a variabilidade dos dados em relação à média. Ele representa o quanto os valores individuais de um conjunto de dados tendem a se afastar da média.
 
