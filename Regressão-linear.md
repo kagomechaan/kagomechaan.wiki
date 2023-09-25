@@ -68,6 +68,10 @@ Exemplo:
 
 Exemplo: Pessoas mais simpáticas ganham mais votos, ou as pessoas que ganham mais votos se tornam mais simpáticas?
 
+![image](https://github.com/kagomechaan/kagomechaan/assets/111253954/94a09f2c-b37c-4637-ad7d-4d87b45aff19)
+
+> Exemplo de aplicação da correlação 👆
+
 ***
 
 # ➡️ Coeficiente de determinação  R²
@@ -115,6 +119,8 @@ Uma linha de tendência linear é uma linha reta de melhor ajuste que é usada c
 No exemplo a seguir, uma linha de tendência linear mostra claramente que as vendas de frigorífico aumentaram consistentemente em um período de 13 anos. Observe que o valor R-quadrado é 0,9036, que é um bom ajuste da linha para os dados.
 
 ![image](https://github.com/kagomechaan/kagomechaan/assets/111253954/f7bf1267-0f2c-4593-8f49-b3ae6fc66658)
+
+
 
 ### Logarítmica
 
