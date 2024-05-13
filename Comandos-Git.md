@@ -89,16 +89,16 @@ Aqui nós seguimos o seguinte padrão de nome das branchs:
 
 -> É aqui que entra o código que você gerou no github, após a criação de um nome para sua branch, seguido pelo mesmo ` # `
 
-- Exibe um histórico de commits. 
-
 `$ git log`
-
-- Baixa o conteúdo do repositório remoto, atualizando automaticamente o repositório local.
-
-`$ git pull`
-
-- Envia o conteúdo do repositório local, atualizando automaticamente o repositório remoto.
+- Exibe um histórico de commits. 
 
 `$ git push`
 
+- Envia o conteúdo do repositório local, atualizando automaticamente o repositório remoto.
+
+`$ git pull`
+
+- Baixa o conteúdo do repositório remoto, atualizando automaticamente o repositório local.
+
 -> Você pode usar `pull`, `push`, `commit`, criar uma branch ou trocar de branch, pelo visual studio code também. 
+
